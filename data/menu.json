@@ -1,0 +1,63 @@
+{
+  "categories": [
+    {
+      "name": "Coffee & Drinks",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Classic Italian espresso"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Creamy espresso with steamed milk"
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Spiced tea with steamed milk"
+        },
+        {
+          "name": "Filter Coffee",
+          "description": "Freshly brewed coffee"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast & Bagels",
+      "items": [
+        {
+          "name": "Fresh Bagels",
+          "description": "Freshly prepared bagels with various toppings"
+        },
+        {
+          "name": "Breakfast Menu",
+          "description": "Traditional German breakfast options"
+        },
+        {
+          "name": "Muffins",
+          "description": "Homemade fresh muffins"
+        }
+      ]
+    },
+    {
+      "name": "Lunch & Meals",
+      "items": [
+        {
+          "name": "Couscous",
+          "description": "Mediterranean couscous salad"
+        },
+        {
+          "name": "Sandwiches",
+          "description": "Freshly made sandwiches"
+        },
+        {
+          "name": "Salads",
+          "description": "Fresh seasonal salads"
+        },
+        {
+          "name": "Soup of the Day",
+          "description": "Daily homemade soup"
+        }
+      ]
+    }
+  ]
+}

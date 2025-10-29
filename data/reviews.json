@@ -1,0 +1,30 @@
+{
+  "google_rating": "4.3/5",
+  "total_reviews": "100+",
+  "reviews": [
+    {
+      "author": "Student at TU Berlin",
+      "rating": 5,
+      "text": "Guter Kaffee und frisch zubereitete Bagels! Perfect spot for studying with great wifi.",
+      "date": "2024"
+    },
+    {
+      "author": "Local Resident",
+      "rating": 4,
+      "text": "The staff is terrific and the atmosphere is very pleasant. Democratic prices make it accessible for everyone.",
+      "date": "2024"
+    },
+    {
+      "author": "Visitor",
+      "rating": 5,
+      "text": "Cozy student café with comfortable chairs and a beautiful beer garden in summer. Great place to relax!",
+      "date": "2024"
+    },
+    {
+      "author": "Regular Customer",
+      "rating": 4,
+      "text": "Coffee and Chai Latte taste very delicious. The muffins are amazing too!",
+      "date": "2024"
+    }
+  ]
+}
